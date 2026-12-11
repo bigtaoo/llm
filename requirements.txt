@@ -1,0 +1,5 @@
+# 阶段 1–2 所需。后续阶段会按需追加（transformers、datasets 等）。
+numpy
+matplotlib
+pytest
+torch    # Windows 上从 PyPI 装的是 CPU 版；阶段 1 只用它来核对你算的梯度
